@@ -1,0 +1,23 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: agent_glasses_memory_mysql
+    environment:
+      MYSQL_DATABASE: agent_glasses_memory
+      MYSQL_USER: agent_user
+      MYSQL_PASSWORD: agent_password
+      MYSQL_ROOT_PASSWORD: root_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    command: --mysql-native-password=ON
+
+  redis:
+    image: redis:7-alpine
+    container_name: agent_glasses_memory_redis
+    ports:
+      - "6379:6379"
+
+volumes:
+  mysql_data:

@@ -1,0 +1,10 @@
+{
+  "device_id": "glasses-demo-001",
+  "event_type": "voice_note",
+  "transcript": "Remember this idea. Smart glasses are not the product. The backend memory layer is the product.",
+  "context": {
+    "source": "demo",
+    "location_label": "office",
+    "confidence": 0.92
+  }
+}
